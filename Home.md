@@ -12,7 +12,7 @@ You maybe wonder who is using this small light weight engine.  To be honest at t
 Nothing.  Yes you read that right this code base is self supportive and only requires a modern browser.  We have ran the code in FireFox, Chrome, Internet Explorer, and Microsoft Edge.  If you do have a browser you have tried to run the code in and it didn't work, please send us a report so we can address this issue.
 
 ### Why did you put this project on GitHub?
-For the most part we never intended to share the code base but after several request from my livecode.tv/lede701 channel we placed it here to share with those watching the progress of the game engine.
+For the most part we never intended to share the code base but after several request from my livecoding.tv/lede701 channel we placed it here to share with those watching the progress of the game engine.
 
 ### Where is the documentation for the engine?
 At this time there is no documentation for the game engine other then the demo script.  There is also several recorded live development sessions you can watch on my livecode channel.  But as more development happens on the engine we will work on creating documentation so that users can quickly get the engine up and running.
