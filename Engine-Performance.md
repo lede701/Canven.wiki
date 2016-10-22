@@ -1,6 +1,6 @@
 # Game Engine Performance
 
-Game are always task intensive and so far the little bit of code has shown that this engine might have a decent future.  For a test the current testing project I have been working on I added an auto spawning process that would shoot 36 balls a second into the game field.  Here is a screen shoot of the results:
+Games are always task intensive and so far the little bit of code has shown that this engine might have a decent future.  For a test the current testing project I have been working on I added an auto spawning process that would shoot 36 balls a second into the game field.  Here is a screen shoot of the results:
 
 ![Canven Test](http://www.zaxisstudios.com/images/canven/canven-20161021.PNG)
 
