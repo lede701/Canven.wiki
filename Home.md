@@ -18,7 +18,7 @@ For the most part we never intended to share the code base but after several req
 At this time there is no documentation for the game engine other then the demo script.  There is also several recorded live development sessions you can watch on my livecode channel.  But as more development happens on the engine we will work on creating documentation so that users can quickly get the engine up and running.
  
 ### I like your work is there anything I can do to help?
-Sure, if you have written an amazing piece of code and would like it included in the engine please send it to us!  There are a lot of feature that need to be developed, bugs to be squashed, or heck someone to push me father along.  Any time or ideas is something we find useful and would enjoy reading or learning.
+Sure, if you have written an amazing piece of code and would like it included in the engine please send it to us!  There are a lot of feature that need to be developed, bugs to be squashed, or heck someone to push me farther along.  Any time or ideas is something we find useful and would enjoy reading or learning.
 
 ### Why did you build this code instead of just using other frameworks?
 First off I like building game engines I find it a lot of fun and very challenging.  Optimizing code and dealing with data structures is something I always strive to be better at managing and building.  I've also built a few custom client engines that are interactive but not game worthy.  But all that aside books have been a striving force for my motivation in creating code and this project was inspired as I started reading Advanced Game Design with HTML5 and JavaScript.
